@@ -2,6 +2,8 @@ There are two ways to control content caching:
 * Apply an attribute to action methods or controllers;
 * ?
 
+Tools: fiddler. Reason: IE 304 <=> cache is retrieved from client (needs to be checked).
+
 Notes:
 * http-headers (no-cache, privte, public);
 * client cache;
