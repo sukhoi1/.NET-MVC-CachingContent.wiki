@@ -13,7 +13,17 @@ Tools: fiddler. Reason: IE 304 <=> cache is retrieved from client (needs to be c
 Notes:
 * http-headers (no-cache, privte, public);
 * proxy, client and output ASP.NET cache;
-* result code 304;
+
+
+***
+
+304 - not modified.
+
+200 - OK.
+
+***
+
+
 
 Note: event slightest variation in URL can cause the browser to bypass its cached data and make a request to server. For example "/Home/Index", "/Home", "/".
 
