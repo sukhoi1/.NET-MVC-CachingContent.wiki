@@ -11,8 +11,6 @@ There are two ways to control content caching:
      3. VaryByParam;
 * Configure caching programmatically.
 
-Tools: fiddler. Reason: IE 304 <=> cache is retrieved from client (needs to be checked).
-
 Notes:
 * http-headers (no-cache, privte, public);
 * client, server cache [vs? proxy, client and output ASP.NET cache];
