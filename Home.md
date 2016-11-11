@@ -13,7 +13,7 @@ There are two ways to control content caching:
 
 Notes:
 * http-headers (no-cache, privte, public);
-* client, server cache [vs? proxy, client and output ASP.NET cache];
+* client, server-side memory cache [vs? proxy, client and output ASP.NET cache];
 
 ***
 
