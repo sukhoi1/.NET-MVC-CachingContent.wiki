@@ -6,6 +6,9 @@
 
 There are two ways to control content caching:
 * Apply **OutputCache** attribute to action methods or controllers;
+     1. Location;
+     2. Varybyheader;
+     3. VaryByParam;
 * Configure caching programmatically.
 
 Tools: fiddler. Reason: IE 304 <=> cache is retrieved from client (needs to be checked).
