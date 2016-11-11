@@ -16,7 +16,11 @@ Notes:
 
 ***
 
+### Tools:
+
 ~~Glimpse~~ - can only repost on requests that server receives.
+
+Fiddler - 
 
 ***
 
