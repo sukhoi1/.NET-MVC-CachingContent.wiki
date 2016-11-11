@@ -14,6 +14,9 @@ Notes:
 * http-headers (no-cache, privte, public);
 * client, server cache [vs? proxy, client and output ASP.NET cache];
 
+***
+
+~~Glimpse~~ - can only repost on requests that server receives.
 
 ***
 
