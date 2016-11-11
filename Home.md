@@ -12,7 +12,7 @@ Tools: fiddler. Reason: IE 304 <=> cache is retrieved from client (needs to be c
 
 Notes:
 * http-headers (no-cache, privte, public);
-* proxy, client and output ASP.NET cache;
+* client, server cache [vs? proxy, client and output ASP.NET cache];
 
 
 ***
