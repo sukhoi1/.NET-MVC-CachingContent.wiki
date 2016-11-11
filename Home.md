@@ -1,6 +1,6 @@
-Cache - use content of previous requests.
+**Cache** - use content of previous requests.
 
-Request's life cycle: [?].
+**Request's life cycle**: [?].
 
 There are two ways to control content caching:
 * Apply an attribute to action methods or controllers;
