@@ -1,4 +1,4 @@
-**Cache** - use content of previous requests. *same paragraph*
+**Cache** - use content of previous requests.
 **Request's life cycle**: [?].
 
 ***
