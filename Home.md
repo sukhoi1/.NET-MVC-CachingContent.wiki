@@ -19,7 +19,7 @@ Location:
 
 ### Tools:
 
-~~Glimpse~~ - can only repost on requests that server receives.
+~~Glimpse~~ - can only report on requests that server receives.
 
 Fiddler - 
 
