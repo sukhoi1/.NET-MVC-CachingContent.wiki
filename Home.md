@@ -34,7 +34,3 @@ Fiddler -
 
 
 Note: event slightest variation in URL can cause the browser to bypass its cached data and make a request to server. For example "/Home/Index", "/Home", "/".
-
-Table 1. OutputCache Attributes
-
-Table 2. OutputCache Location.
