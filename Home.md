@@ -6,6 +6,7 @@
 
 There are two ways to control content caching:
 * Apply **OutputCache** attribute to action methods or controllers;
+     0. Duration;
      1. Location;
      2. VaryByHeader;
      3. VaryByParam;
