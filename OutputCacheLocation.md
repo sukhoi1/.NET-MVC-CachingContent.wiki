@@ -1,4 +1,4 @@
-Http-header Cache-Control values:
+Http-header values:
 
 | Chache-Control  | Client cache | Proxy server cache |
 | ------------- | ------------- | ------------- |
