@@ -11,7 +11,7 @@ There are two ways to control content caching:
      3. VaryByParam;
 * Configure caching programmatically.
 
-Notes:
+Location:
 * http-headers (no-cache, privte, public);
 * server-side memory cache (is the synonym to output ASP.NET cache);
 * Cache-Control header values: private, public, no-cache => controls caching by clients and proxies;
