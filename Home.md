@@ -12,7 +12,7 @@ There are two ways to control content caching:
 * Configure caching programmatically.
 
 Location:
-* http-headers (no-cache, privte, public);
+* http-headers (no-cache, private, public);
 * server-side memory cache (is the synonym to output ASP.NET cache);
 * Cache-Control header values: private, public, no-cache => controls caching by clients and proxies;
 
