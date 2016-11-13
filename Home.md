@@ -10,6 +10,8 @@ There are two ways to control content caching:
      1. Location;
      2. VaryByHeader;
      3. VaryByParam;
+     4. VaryByCustom;
+     5. Caching Profiles;
 * Configure caching programmatically.
 
 Location:
