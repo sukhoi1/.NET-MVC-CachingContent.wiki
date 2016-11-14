@@ -29,7 +29,7 @@ Location:
 
 ~~Glimpse~~ - can only report on requests that server receives.
 
-Fiddler - 
+Fiddler - ensure the proper cookies, headers and cache directives are transferred between the client and server.
 
 ***
 
