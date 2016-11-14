@@ -11,10 +11,12 @@ There are two ways to control content caching:
      2. VaryByHeader;
      3. VaryByParam;
      4. VaryByCustom;
-     5. Caching Profiles;
+     5. Caching Profiles, disable cache by updating config only (no changes to code);
      6. Reconfiguring cache for child actions (and when it won't work);
      7. Donut caching: https://github.com/moonpyk/mvcdonutcaching;
      8. Donut-hole caching;
+     9. Configure caching from code;
+     10. Validate cache;
 * Configure caching programmatically.
 
 Location:
