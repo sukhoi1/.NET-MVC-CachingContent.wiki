@@ -1,3 +1,5 @@
+> Go to: https://github.com/sukhoi1/.NET-MVC/wiki/4.-Caching-Data-&-Content
+
 **Cache** - use content of previous requests.
 
 **Request's life cycle**:
